@@ -22,7 +22,7 @@ red-light runner hits it and the referee scores the crossing `FAILED`.
 ### Docker (recommended)
 
 The Docker image (Dockerfile and build/run scripts) is in
-[LabARM/LabXX-Problem3](https://github.com/kamilmlodzikowski/LabARM/tree/main/LabXX-Problem3).
+[LabARM/Lab10-Problem2](https://github.com/kamilmlodzikowski/LabARM/tree/main/Lab10-Problem2).
 It clones this repository into `/arm_ws/src`, downloads the 3D models and
 builds the workspace. Inside the container, run:
 
@@ -34,7 +34,7 @@ To open another terminal in the running container, for example to drive the
 robot with the keyboard:
 
 ```bash
-docker exec -it ARM_XX bash
+docker exec -it ARM_10 bash
 ```
 
 ```bash
